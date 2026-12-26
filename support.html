@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumlings – Hỗ trợ / Support</title>
+  <style>
+    :root {
+      --bg: #0f0d1e;
+      --card: #1a1730;
+      --accent: #f5a623;
+      --text: #e8e0d0;
+      --muted: #9e95a8;
+      --border: #2e2a45;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem 4rem;
+    }
+    .lantern {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      filter: drop-shadow(0 0 16px #f5a62388);
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-align: center;
+      margin-bottom: 0.25rem;
+    }
+    .subtitle {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.75rem;
+      max-width: 600px;
+      width: 100%;
+      margin-bottom: 1.25rem;
+    }
+    .card h2 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    .card p + p { margin-top: 0.75rem; }
+    .email-btn {
+      display: inline-block;
+      margin-top: 1.25rem;
+      padding: 0.6rem 1.4rem;
+      background: var(--accent);
+      color: #0f0d1e;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border-radius: 0.6rem;
+      text-decoration: none;
+    }
+    .faq-item { margin-bottom: 1.25rem; }
+    .faq-item dt {
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+      font-size: 0.9rem;
+    }
+    .faq-item dd {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--text);
+      margin-left: 0;
+    }
+    footer {
+      color: var(--muted);
+      font-size: 0.75rem;
+      text-align: center;
+      margin-top: 2rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <div class="lantern">🏮</div>
+  <h1>Lumlings</h1>
+  <p class="subtitle">Hỗ trợ &amp; FAQ &nbsp;·&nbsp; Support &amp; FAQ</p>
+
+  <div class="card">
+    <h2>📧 Liên hệ / Contact</h2>
+    <p>Gặp lỗi hoặc có câu hỏi? Gửi email cho chúng tôi, chúng tôi sẽ trả lời trong 1–2 ngày làm việc.</p>
+    <p>Found a bug or have a question? Email us and we'll reply within 1–2 business days.</p>
+    <a class="email-btn" href="mailto:support@airbox.vn">support@airbox.vn</a>
+  </div>
+
+  <div class="card">
+    <h2>❓ Câu hỏi thường gặp / FAQ</h2>
+    <dl>
+      <div class="faq-item">
+        <dt>Tiến độ của tôi bị mất sau khi cập nhật?</dt>
+        <dd>Tiến độ được lưu trên thiết bị qua PlayerPrefs. Cập nhật thông thường không xoá dữ liệu. Nếu xoá và cài lại game thì tiến độ sẽ mất.</dd>
+      </div>
+      <div class="faq-item">
+        <dt>My progress disappeared after an update?</dt>
+        <dd>Progress is stored on your device. Normal updates keep your data. Deleting and reinstalling the app will reset progress.</dd>
+      </div>
+      <div class="faq-item">
+        <dt>Game có cần kết nối mạng không? / Does it need internet?</dt>
+        <dd>Không. Lumlings chơi hoàn toàn offline. &nbsp;·&nbsp; No. Lumlings is fully offline.</dd>
+      </div>
+      <div class="faq-item">
+        <dt>Màn nào quá khó, có thể bỏ qua không? / Can I skip a level?</dt>
+        <dd>Mỗi màn đều có thể thắng được. Thử dùng Đom Đóm (nút F) và hoán đổi (nút S). &nbsp;·&nbsp; Every level is winnable. Try using the Firefly (F) and swap (S) abilities.</dd>
+      </div>
+    </dl>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Chính sách riêng tư / Privacy Policy</a>
+  </footer>
+
+</body>
+</html>
