@@ -24,24 +24,9 @@
       align-items: center;
       padding: 2rem 1rem 4rem;
     }
-    .lantern {
-      font-size: 3rem;
-      margin-bottom: 1rem;
-      filter: drop-shadow(0 0 16px #f5a62388);
-    }
-    h1 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: var(--accent);
-      text-align: center;
-      margin-bottom: 0.25rem;
-    }
-    .subtitle {
-      font-size: 0.85rem;
-      color: var(--muted);
-      text-align: center;
-      margin-bottom: 2.5rem;
-    }
+    .lantern { font-size: 3rem; margin-bottom: 1rem; }
+    h1 { font-size: 1.5rem; font-weight: 700; color: var(--accent); text-align: center; margin-bottom: 0.25rem; }
+    .subtitle { font-size: 0.85rem; color: var(--muted); text-align: center; margin-bottom: 2.5rem; }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -59,42 +44,28 @@
       color: var(--accent);
       margin-bottom: 1rem;
     }
-    .card p {
-      font-size: 0.95rem;
-      line-height: 1.7;
-      color: var(--text);
-    }
+    .card p { font-size: 0.95rem; line-height: 1.7; color: var(--text); }
     .card p + p { margin-top: 0.75rem; }
-    .email-btn {
-      display: inline-block;
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
       margin-top: 1.25rem;
-      padding: 0.6rem 1.4rem;
-      background: var(--accent);
-      color: #0f0d1e;
-      font-weight: 700;
-      font-size: 0.9rem;
+      padding: 0.9rem 1rem;
+      background: rgba(245,166,35,0.07);
+      border: 1px solid rgba(245,166,35,0.18);
       border-radius: 0.6rem;
-      text-decoration: none;
+      font-size: 0.9rem;
     }
+    .contact-row .icon { font-size: 1.1rem; flex-shrink: 0; }
+    .contact-row a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .contact-row a:hover { text-decoration: underline; }
+    .contact-name { color: var(--muted); font-size: 0.8rem; margin-top: 0.3rem; }
     .faq-item { margin-bottom: 1.25rem; }
-    .faq-item dt {
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 0.3rem;
-      font-size: 0.9rem;
-    }
-    .faq-item dd {
-      font-size: 0.9rem;
-      line-height: 1.65;
-      color: var(--text);
-      margin-left: 0;
-    }
-    footer {
-      color: var(--muted);
-      font-size: 0.75rem;
-      text-align: center;
-      margin-top: 2rem;
-    }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-item dt { font-weight: 600; color: var(--accent); margin-bottom: 0.3rem; font-size: 0.9rem; }
+    .faq-item dd { font-size: 0.9rem; line-height: 1.65; color: var(--text); margin-left: 0; }
+    footer { color: var(--muted); font-size: 0.75rem; text-align: center; margin-top: 2rem; }
     footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
@@ -106,29 +77,44 @@
 
   <div class="card">
     <h2>📧 Liên hệ / Contact</h2>
-    <p>Gặp lỗi hoặc có câu hỏi? Gửi email cho chúng tôi, chúng tôi sẽ trả lời trong 1–2 ngày làm việc.</p>
-    <p>Found a bug or have a question? Email us and we'll reply within 1–2 business days.</p>
-    <a class="email-btn" href="mailto:support@airbox.vn">support@airbox.vn</a>
+    <p>Gặp lỗi hoặc có câu hỏi? Liên hệ trực tiếp, chúng tôi phản hồi trong 1–2 ngày làm việc.</p>
+    <p>Found a bug or have a question? Reach out directly — we reply within 1–2 business days.</p>
+
+    <div class="contact-row">
+      <span class="icon">📧</span>
+      <div>
+        <a href="mailto:ailinh.thn@gmail.com">ailinh.thn@gmail.com</a>
+        <div class="contact-name">Lộc Phạm</div>
+      </div>
+    </div>
+
+    <div class="contact-row">
+      <span class="icon">📞</span>
+      <div>
+        <a href="tel:+84865321368">+84 865 321 368</a>
+        <div class="contact-name">Zalo / WhatsApp / Gọi trực tiếp</div>
+      </div>
+    </div>
   </div>
 
   <div class="card">
     <h2>❓ Câu hỏi thường gặp / FAQ</h2>
     <dl>
       <div class="faq-item">
-        <dt>Tiến độ của tôi bị mất sau khi cập nhật?</dt>
-        <dd>Tiến độ được lưu trên thiết bị qua PlayerPrefs. Cập nhật thông thường không xoá dữ liệu. Nếu xoá và cài lại game thì tiến độ sẽ mất.</dd>
+        <dt>Tiến độ bị mất sau khi cập nhật?</dt>
+        <dd>Tiến độ lưu trên thiết bị qua PlayerPrefs. Cập nhật thông thường không xoá dữ liệu. Xoá và cài lại game thì mất.</dd>
       </div>
       <div class="faq-item">
-        <dt>My progress disappeared after an update?</dt>
+        <dt>Progress disappeared after an update?</dt>
         <dd>Progress is stored on your device. Normal updates keep your data. Deleting and reinstalling the app will reset progress.</dd>
       </div>
       <div class="faq-item">
         <dt>Game có cần kết nối mạng không? / Does it need internet?</dt>
-        <dd>Không. Lumlings chơi hoàn toàn offline. &nbsp;·&nbsp; No. Lumlings is fully offline.</dd>
+        <dd>Không / No — Lumlings chơi hoàn toàn offline.</dd>
       </div>
       <div class="faq-item">
-        <dt>Màn nào quá khó, có thể bỏ qua không? / Can I skip a level?</dt>
-        <dd>Mỗi màn đều có thể thắng được. Thử dùng Đom Đóm (nút F) và hoán đổi (nút S). &nbsp;·&nbsp; Every level is winnable. Try using the Firefly (F) and swap (S) abilities.</dd>
+        <dt>Màn quá khó, có thể bỏ qua không? / Can I skip a level?</dt>
+        <dd>Mỗi màn đều thắng được. Thử dùng Đom Đóm (nút F) và hoán đổi (nút S). &nbsp;·&nbsp; Every level is winnable. Try the Firefly (F) and Swap (S) abilities.</dd>
       </div>
     </dl>
   </div>
